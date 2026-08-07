@@ -29,10 +29,7 @@ namespace oop02
             #endregion
 
 
-            #region
-            #endregion
-
-
+            #region Practical Questions
 
             #region
             #endregion
@@ -40,6 +37,26 @@ namespace oop02
 
             #region
             #endregion
+
+
+            #region
+            #endregion
+
+
+            #region
+            #endregion
+
+            #region
+            #endregion
+
+
+            #region
+            #endregion
+            #endregion
+
+
+
+
         }
     }
 }

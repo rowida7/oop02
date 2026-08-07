@@ -1,0 +1,51 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Reflection.PortableExecutable;
+using System.Text;
+using static System.Runtime.InteropServices.JavaScript.JSType;
+
+namespace oop02
+{
+    internal struct DeliveryCente
+    {
+        private Shipment[] shipments;
+        public DeliveryCente()
+        {
+            shipments = new Shipment[10];
+        }
+
+        #region Add an integer indexer
+        //Returns the shipment at the given position.
+        //Allows replacing a shipment.
+        //If the index is invalid, the getter returns default.
+        //If the index is invalid while setting, do nothing.
+
+        public Shipment this[int index]
+        {
+            get
+            {
+                if (index < shipments.Length && index >= 0)
+                {
+                    return shipments[index];
+                }
+
+                return default;
+
+            }
+
+            set
+            {
+                if (index < shipments.Length && index >= 0)
+                {
+                    shipments[index] = value;
+
+                }
+            }
+        }
+
+        #endregion
+
+
+    }
+    
+}
