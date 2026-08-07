@@ -122,6 +122,18 @@ namespace oop02
 
             #endregion
 
+            #region Demonstrate Class Relationships
+            DeliveryAddress address = new DeliveryAddress("Cairo", "Tahrir", 15);
+            Shipment standard = new StandardShipment("S001","Books",2,50,address);
+            Shipment express = new ExpressShipment("S001","Books",2,50,address,200);
+            Shipment international = new InternationalShipment("S001","Books",2,50,address,"UAE", 1000);
+            DeliveryCenter deliveryCenter = new DeliveryCenter();
+            deliveryCenter.AddShipment(standard);
+            deliveryCenter.AddShipment(express);
+            deliveryCenter.AddShipment(international);
+            deliveryCenter.PrintAllShipments();
+
+            #endregion
         }
     }
 }

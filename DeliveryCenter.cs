@@ -85,7 +85,7 @@ namespace oop02
             {
                 for (int i = 0; i < shipments.Length; i++)
                 {
-                    if (shipments[i].TrackingCode == null)
+                    if (shipments[i]?.TrackingCode == null)
                     {
                         shipments[i] = newShipment;
                         return true;
