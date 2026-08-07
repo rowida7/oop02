@@ -6,10 +6,10 @@ using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace oop02
 {
-    internal struct DeliveryCente
+    internal struct DeliveryCenter
     {
         private Shipment[] shipments;
-        public DeliveryCente()
+        public DeliveryCenter()
         {
             shipments = new Shipment[10];
         }
