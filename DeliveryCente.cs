@@ -46,6 +46,38 @@ namespace oop02
         #endregion
 
 
+
+        #region Add a string indexer
+        //Returns the first shipment with the matching tracking code.
+        //Returns default if no matching shipment is found.
+
+        public Shipment this[string trackingCode]
+        {
+            get
+            {
+                if (shipments is not null)
+                {
+                    foreach (Shipment shipment in shipments)
+                    {
+
+                        if (shipment.TrackingCode == trackingCode)
+                        {
+                            return shipment;
+                        }
+                    }
+
+                }
+                return default;
+            }
+        }
+
+        #endregion
+
+
+
+  
+
+
     }
-    
+
 }
