@@ -9,9 +9,10 @@ namespace oop02
     internal class DeliveryCenter
     {
         private Shipment[] shipments;
+        public string CenterName {  get; set; }
         public DeliveryCenter()
         {
-            shipments = new Shipment[10];
+            shipments = new Shipment[20];
         }
 
         #region Add an integer indexer
