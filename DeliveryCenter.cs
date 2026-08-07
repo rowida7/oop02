@@ -118,6 +118,14 @@ namespace oop02
 
 
         #region PrintAllShipments
+        public void PrintAllShipments()
+        {
+            foreach(Shipment shipment in shipments)
+            {
+                Console.WriteLine(shipment);     
+            }
+            
+        }
 
         #endregion
 
