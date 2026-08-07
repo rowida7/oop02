@@ -73,9 +73,30 @@ namespace oop02
 
         #endregion
 
+        #region Add Method named AddShipment
+        //Adds the shipment to the first available position.
+        //Returns true if the shipment was added successfully.
+        //Returns false if the delivery center is full
+
+        public bool AddShipment(Shipment newShipment)
+        {
+            if (shipments is not null)
+            {
+                for (int i = 0; i < shipments.Length; i++)
+                {
+                    if (shipments[i].TrackingCode == null)
+                    {
+                        shipments[i] = newShipment;
+                        return true;
+                    }
+                }
+            }
+
+            return false;
+        }
+        #endregion
 
 
-  
 
 
     }
