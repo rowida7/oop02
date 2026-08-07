@@ -23,6 +23,8 @@ namespace oop02
             ExtraFee = extraFee;
         }
 
+        public ExpressShipment() { }
+
 
         public double EstimatedCost { get { return DeliveryFee + (Weight * 5d) + ExtraFee; } }
     }

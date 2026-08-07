@@ -25,6 +25,8 @@ namespace oop02
                     customsFee = value;
             }
         }
+
+        public InternationalShipment() { }
         public InternationalShipment(string trackingCode, string description, double weight, 
             double deliveryFree, DeliveryAddress destination, string destinationCountry, double customsFee)
            : base(trackingCode, description, weight, deliveryFree, destination) 
