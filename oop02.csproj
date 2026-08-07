@@ -7,4 +7,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Include="..\oop01\DeliveryAddress.cs" Link="DeliveryAddress.cs" />
+    <Compile Include="..\oop01\Shipment.cs" Link="Shipment.cs" />
+  </ItemGroup>
+
 </Project>
