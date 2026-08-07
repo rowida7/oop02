@@ -98,7 +98,28 @@ namespace oop02
         #endregion
 
 
+        #region RemoveShipment
+        public bool RemoveShipment(string trackingCode)
+        {
+            if (shipments is not null)            
+            {
+                for (int i = 0; i < shipments.Length; i++)
+                {
+                    if (shipments[i].TrackingCode == trackingCode)
+                    {
+                        shipments[i] = default;
+                        return true;
+                    }
+                }
+            }
+            return false;
+        }
+        #endregion
 
+
+        #region PrintAllShipments
+
+        #endregion
 
     }
 
