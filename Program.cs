@@ -30,95 +30,95 @@ namespace oop02
 
 
             #region Practical Questions
-            //a.Create a DeliveryCenter.
-            DeliveryCenter deliveryCenter = new DeliveryCenter();
+            ////a.Create a DeliveryCenter.
+            //DeliveryCenter deliveryCenter = new DeliveryCenter();
 
-            //b.Read data for three shipments from the user.
+            ////b.Read data for three shipments from the user.
 
-            for (int i = 1; i <= 3; i++)
-            {
+            //for (int i = 1; i <= 3; i++)
+            //{
 
-                Console.WriteLine($"Enter Shipment {i} Data");
-                Console.WriteLine($"Enter the TrackingCode:");
-                string? trackingCode = Console.ReadLine();
+            //    Console.WriteLine($"Enter Shipment {i} Data");
+            //    Console.WriteLine($"Enter the TrackingCode:");
+            //    string? trackingCode = Console.ReadLine();
 
-                Console.WriteLine($"Enter the Description:");
-                string? description = Console.ReadLine();
+            //    Console.WriteLine($"Enter the Description:");
+            //    string? description = Console.ReadLine();
 
-                bool isParsed;
-                double weight, deliveryFee;
-                do
-                {
-                    Console.WriteLine($"Enter the Weight:");
-                    isParsed = double.TryParse(Console.ReadLine(), out weight);
-                }
-                while (!isParsed);
+            //    bool isParsed;
+            //    double weight, deliveryFee;
+            //    do
+            //    {
+            //        Console.WriteLine($"Enter the Weight:");
+            //        isParsed = double.TryParse(Console.ReadLine(), out weight);
+            //    }
+            //    while (!isParsed);
 
-                do
-                {
-                    Console.WriteLine($"Enter the DeliveryFee:");
-                    isParsed = double.TryParse(Console.ReadLine(), out deliveryFee);
-                }
-                while (!isParsed);
-
-
-                Console.WriteLine($"Enter the City:");
-                string? city = Console.ReadLine();
+            //    do
+            //    {
+            //        Console.WriteLine($"Enter the DeliveryFee:");
+            //        isParsed = double.TryParse(Console.ReadLine(), out deliveryFee);
+            //    }
+            //    while (!isParsed);
 
 
-                Console.WriteLine($"Enter the Street:");
-                string? street = Console.ReadLine();
-                int buildingNumber;
-
-                do
-                {
-                    Console.WriteLine($"Enter the BuildingNumber:");
-                    isParsed = int.TryParse(Console.ReadLine(), out buildingNumber);
-                }
-                while (!isParsed);
-
-                DeliveryAddress deliveryAddress = new DeliveryAddress(city, street, buildingNumber);
-                //c.Create each Shipment and add it to the DeliveryCenter.
-                Shipment shipment = new Shipment(trackingCode, description, weight, deliveryFee, deliveryAddress);
-                if (deliveryCenter.AddShipment(shipment))
-                    Console.WriteLine("Shipping Added Successfully");
-            }
+            //    Console.WriteLine($"Enter the City:");
+            //    string? city = Console.ReadLine();
 
 
-            //d.Print the three shipments using the integer indexer.
-            for (int i = 0; i < 3; i++)
-            {
-                Console.WriteLine($"\n=== Shipping {i} Data === ");
-                Console.WriteLine(deliveryCenter[i]);
-            }
+            //    Console.WriteLine($"Enter the Street:");
+            //    string? street = Console.ReadLine();
+            //    int buildingNumber;
 
-            //e.Ask the user to enter a tracking code.
-            Console.WriteLine($"\n\nEnter a tracking code to search:");
-            string? tCode = Console.ReadLine();
+            //    do
+            //    {
+            //        Console.WriteLine($"Enter the BuildingNumber:");
+            //        isParsed = int.TryParse(Console.ReadLine(), out buildingNumber);
+            //    }
+            //    while (!isParsed);
 
-            //f.Search for the shipment using the string indexer.
-            //g.Print the shipment if found; otherwise print:Shipment not found.
-            Shipment sh = deliveryCenter[tCode];
-
-            if (sh.TrackingCode != null)
-            {
-                Console.Write("Shipment found: ");
-                sh.PrintShipment();
-            }
-            else
-            {
-                Console.WriteLine("Shipment not found.");
-            }
+            //    DeliveryAddress deliveryAddress = new DeliveryAddress(city, street, buildingNumber);
+            //    //c.Create each Shipment and add it to the DeliveryCenter.
+            //    Shipment shipment = new Shipment(trackingCode, description, weight, deliveryFee, deliveryAddress);
+            //    if (deliveryCenter.AddShipment(shipment))
+            //        Console.WriteLine("Shipping Added Successfully");
+            //}
 
 
-            //Demonstrate the DeliveryAddress struct copy behavior
-            DeliveryAddress deliveryAddress1 = new DeliveryAddress("Cairo", "Tahrir Street", 15);
-            DeliveryAddress deliveryAddress2;
-            deliveryAddress2 = deliveryAddress1; // it creats a new copy of the data [value type]
-            deliveryAddress2.BuildingNumber = 20;
-            deliveryAddress2.Street = "Makram Ebeid Street"; // it changes in just one copy
-            Console.WriteLine(deliveryAddress1.GetFullAddress());
-            Console.WriteLine(deliveryAddress2.GetFullAddress());
+            ////d.Print the three shipments using the integer indexer.
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    Console.WriteLine($"\n=== Shipping {i} Data === ");
+            //    Console.WriteLine(deliveryCenter[i]);
+            //}
+
+            ////e.Ask the user to enter a tracking code.
+            //Console.WriteLine($"\n\nEnter a tracking code to search:");
+            //string? tCode = Console.ReadLine();
+
+            ////f.Search for the shipment using the string indexer.
+            ////g.Print the shipment if found; otherwise print:Shipment not found.
+            //Shipment sh = deliveryCenter[tCode];
+
+            //if (sh.TrackingCode != null)
+            //{
+            //    Console.Write("Shipment found: ");
+            //    sh.PrintShipment();
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Shipment not found.");
+            //}
+
+
+            ////Demonstrate the DeliveryAddress struct copy behavior
+            //DeliveryAddress deliveryAddress1 = new DeliveryAddress("Cairo", "Tahrir Street", 15);
+            //DeliveryAddress deliveryAddress2;
+            //deliveryAddress2 = deliveryAddress1; // it creats a new copy of the data [value type]
+            //deliveryAddress2.BuildingNumber = 20;
+            //deliveryAddress2.Street = "Makram Ebeid Street"; // it changes in just one copy
+            //Console.WriteLine(deliveryAddress1.GetFullAddress());
+            //Console.WriteLine(deliveryAddress2.GetFullAddress());
 
             #endregion
 

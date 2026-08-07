@@ -6,7 +6,7 @@ using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace oop02
 {
-    internal struct DeliveryCenter
+    internal class DeliveryCenter
     {
         private Shipment[] shipments;
         public DeliveryCenter()
